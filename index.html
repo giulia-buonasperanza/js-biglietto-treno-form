@@ -11,30 +11,30 @@
 </head>
 
 <body>
-    <div class="container" style="max-width: 500px;">
+    <div class="container my-4" style="max-width: 500px;">
         <div id="formSection" class="card shadow">
             <div class="card-body p-5">
                 <h1 class="card-title text-center mb-4">Prenotazione Biglietto Treno</h1>
                 <!--inserimento dati per la premotazione e il calcolo del prezzo-->
                 <form id="prenotazioneForm">
                     <div class="mb-3">
-                        <label for="nomeCompleto" class="form-label">Nome e Cognome</label>
-                        <input type="text" class="form-control" id="nomeCompleto" placeholder="Es. Mario Rossi"
+                        <label for="nome-completo" class="form-label">Nome e Cognome</label>
+                        <input type="text" class="form-control" id="nome-completo" placeholder="Es. Mario Rossi"
                             required>
                     </div>
                     <div class="mb-3">
-                        <label for="kmDaPercorrere" class="form-label">Km da percorrere</label>
-                        <input type="number" class="form-control" id="kmDaPercorrere" placeholder="Es. 150" min="1"
+                        <label for="km-inseriti" class="form-label">Km da percorrere</label>
+                        <input type="number" class="form-control" id="km-inseriti" placeholder="Es. 150" min="1"
                             required>
                     </div>
 
                     <div class="mb-3">
-                        <label for="fasciaEta" class="form-label">Fascia d'età</label>
-                        <select class="form-select" id="fasciaEta" required>
-                            <option value="">Seleziona fascia d'età</option>
-                            <option value="minore18">Minore di 18 anni</option>
+                        <label for="fascia-eta" class="form-label">Fascia d'età</label>
+                        <select class="form-select" id="fascia-eta" required>
+                            <option value="disable selected">Seleziona fascia d'età</option>
+                            <option value="Junior18">Minore di 18 anni</option>
                             <option value="18-65">Tra 18 e 65 anni</option>
-                            <option value="maggiore65">Maggiore di 65 anni</option>
+                            <option value="senior65">Maggiore di 65 anni</option>
                         </select>
                     </div>
 
